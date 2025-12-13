@@ -2,6 +2,9 @@
 
 project ini bermula ketika saya ingin membuat video spped ramp yang perlu fitur track object, namun kebanyakan fitur ini berbayar pada aplikasi edit. jadi saya berfikir untuk membuatnya yang bahkan munkin lebih bagus dan lebih smooth.
 
+auto tracker ini menggunakan teknologi AI dari Facebook yaitu SAM 2. Jadi video yang di Hasilkan insyallah bagus dan smooth.
+anda juga bisa mengkonfigurasi sendiri tingkat smooth dan lainnya dengan catatan jika anda ngerti
+
 
 # how to use:
 
@@ -24,3 +27,6 @@ Indonsia:
 5. klik posisi yang akan anda track
 6. tuggu
 7. download hasilnya
+
+
+semoga ini bermanfaat untuk anda
